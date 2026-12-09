@@ -22,6 +22,13 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '1.13.0',
+    date: '2026-12-09',
+    changes: [
+      'Path of Building (Rust) is gone from the site: the official web version replaces it, and old /pob and /web-pob links open the home page',
+    ],
+  },
+  {
     version: '1.12.1',
     date: '2026-11-22',
     changes: [

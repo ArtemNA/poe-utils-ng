@@ -47,5 +47,5 @@ Thumbs.db
 .env.*
 .vercel
 
-# Project-local tools (the PoB dev server copy)
+# Project-local tools
 /.toolchain/

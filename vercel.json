@@ -5,35 +5,18 @@
   "outputDirectory": "dist/poe-utils-ng/browser",
   "redirects": [
     {
-      "source": "/pob/(.*)",
-      "destination": "/pob",
+      "source": "/(pob|web-pob|pob-app)(/.*)?",
+      "destination": "/",
       "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/proxy",
-      "destination": "/api/proxy"
-    },
-    {
-      "source": "/((?!api/|pob-app/|proxy$).*)",
+      "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
   ],
   "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "Cross-Origin-Opener-Policy",
-          "value": "same-origin"
-        },
-        {
-          "key": "Cross-Origin-Embedder-Policy",
-          "value": "require-corp"
-        }
-      ]
-    },
     {
       "source": "/assets/(.*)",
       "headers": [
@@ -43,10 +26,5 @@
         }
       ]
     }
-  ],
-  "functions": {
-    "api/proxy.ts": {
-      "maxDuration": 300
-    }
-  }
+  ]
 }

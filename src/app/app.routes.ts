@@ -1,4 +1,4 @@
-import { RouterStateSnapshot, Routes } from '@angular/router';
+import { Routes } from '@angular/router';
 
 /**
  * One lazy route per tool. Paths match the old site's hash ids, so a link like
@@ -62,28 +62,6 @@ export const routes: Routes = [
     title: 'Minesweeper · PoE Tools',
     loadComponent: () => import('./tools/minesweeper/minesweeper').then((m) => m.Minesweeper),
   },
-  // Path of Building in a same-origin frame of /pob-app/ (static files, not
-  // part of this build) that the app shell keeps alive between visits: /pob
-  // over the whole window, /web-pob under the bar. The address stays the
-  // route's, so a shared link never names a build folder. A new build in the
-  // query or the #fragment reuses the component, so the guard runs on those
-  // changes too: the one case that reloads the frame and could lose work.
-  ...(['pob', 'web-pob'] as const).map((path) => ({
-    path,
-    title: 'Path of Building · PoE Tools',
-    data: { full: path === 'pob' },
-    runGuardsAndResolvers: 'always' as const,
-    loadComponent: () => import('./tools/web-pob/web-pob').then((m) => m.WebPob),
-    // typed loosely so this file does not pull the component out of its chunk
-    canDeactivate: [
-      (
-        page: { canLeave?: (next: RouterStateSnapshot) => boolean } | null,
-        _route: unknown,
-        _state: unknown,
-        next: RouterStateSnapshot,
-      ) => page?.canLeave?.(next) ?? true,
-    ],
-  })),
   {
     // not a tool, so it is not in TOOLS — reached from the sidebar footer
     path: 'account',
