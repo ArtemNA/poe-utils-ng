@@ -1,6 +1,6 @@
 {
   "name": "poe-utils-ng",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -16,6 +16,7 @@
     "test:voyage": "node scripts/voyage-plan.mjs",
     "test:api": "node scripts/api-load.mjs",
     "test:version": "node scripts/version-check.mjs",
+    "test:poe2tree": "node scripts/poe2tree-check.mjs",
     "fetch:strategy": "node scripts/fetch-strategy-items.mjs",
     "fetch:atlas-stats": "node scripts/fetch-atlas-stats.mjs"
   },

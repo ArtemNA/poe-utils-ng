@@ -22,6 +22,13 @@ export interface Release {
 
 export const RELEASES: Release[] = [
   {
+    version: '1.14.0',
+    date: '2026-12-12',
+    changes: [
+      'PoE2 Tree Route at /poe2-tree (not in the menu): mark the passives you want on the Path of Exile 2 tree and get the fewest-points route from your class start, searched by 5 parallel workers',
+    ],
+  },
+  {
     version: '1.13.0',
     date: '2026-12-09',
     changes: [

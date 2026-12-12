@@ -48,6 +48,12 @@ export const routes: Routes = [
     loadComponent: () => import('./tools/atlas/atlas').then((m) => m.Atlas),
   },
   {
+    // LOCAL ONLY — do not commit: the page and its data are git-excluded.
+    path: 'poe2-tree',
+    title: 'PoE2 Tree · PoE Tools',
+    loadComponent: () => import('./tools/poe2tree/poe2-tree').then((m) => m.Poe2Tree),
+  },
+  {
     path: 'strategy',
     title: 'Map Strategy · PoE Tools',
     loadComponent: () => import('./tools/strategy/strategy').then((m) => m.Strategy),

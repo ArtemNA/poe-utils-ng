@@ -60,6 +60,13 @@ export const TOOLS: ToolDef[] = [
     icon: '<circle cx="12" cy="12" r="2.5"/><circle cx="12" cy="12" r="9"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/>',
   },
   {
+    // Off the menu on purpose: reachable only at /poe2-tree.
+    id: 'poe2-tree',
+    hidden: true,
+    label: 'PoE2 Tree Route',
+    icon: '<circle cx="5" cy="19" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="17" r="2"/><path d="M6.5 17.5L11 7M13 7l5 8.5"/>',
+  },
+  {
     id: 'strategy',
     label: 'Map Strategy',
     icon: '<path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2z"/><path d="M9 4v14M15 6v14"/>',
